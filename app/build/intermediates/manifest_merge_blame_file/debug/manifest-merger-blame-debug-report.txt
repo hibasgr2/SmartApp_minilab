@@ -1,0 +1,208 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<!--
+3    ~ Copyright 2022 The TensorFlow Authors. All Rights Reserved.
+4    ~
+5    ~ Licensed under the Apache License, Version 2.0 (the "License");
+6    ~ you may not use this file except in compliance with the License.
+7    ~ You may obtain a copy of the License at
+8    ~
+9    ~       http://www.apache.org/licenses/LICENSE-2.0
+10    ~
+11    ~ Unless required by applicable law or agreed to in writing, software
+12    ~ distributed under the License is distributed on an "AS IS" BASIS,
+13    ~ WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+14    ~ See the License for the specific language governing permissions and
+15    ~ limitations under the License.
+16-->
+17<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+18    xmlns:dist="http://schemas.android.com/apk/distribution"
+19    package="org.tensorflow.lite.examples.imagesegmentation"
+20    android:versionCode="1"
+21    android:versionName="1.0" >
+22
+23    <uses-sdk
+24        android:minSdkVersion="21"
+25        android:targetSdkVersion="35" />
+26    <!-- Enable instant app support -->
+27    <dist:module dist:instant="true" />
+27-->C:\Users\hp\AndroidStudioProjects\SmartApp_Google_SAGHIRHiba\app\src\main\AndroidManifest.xml:21:5-40
+27-->C:\Users\hp\AndroidStudioProjects\SmartApp_Google_SAGHIRHiba\app\src\main\AndroidManifest.xml:21:18-37
+28
+29    <!-- Declare features -->
+30    <uses-feature android:name="android.hardware.camera" />
+30-->C:\Users\hp\AndroidStudioProjects\SmartApp_Google_SAGHIRHiba\app\src\main\AndroidManifest.xml:24:5-60
+30-->C:\Users\hp\AndroidStudioProjects\SmartApp_Google_SAGHIRHiba\app\src\main\AndroidManifest.xml:24:19-57
+31
+32    <!-- Declare permissions -->
+33    <uses-permission android:name="android.permission.CAMERA" />
+33-->C:\Users\hp\AndroidStudioProjects\SmartApp_Google_SAGHIRHiba\app\src\main\AndroidManifest.xml:27:5-65
+33-->C:\Users\hp\AndroidStudioProjects\SmartApp_Google_SAGHIRHiba\app\src\main\AndroidManifest.xml:27:22-62
+34
+35    <permission
+35-->[androidx.core:core:1.15.0] C:\Users\hp\.gradle\caches\8.14.4\transforms\fc474b737ee1299a67cff3d7398d57c7\transformed\core-1.15.0\AndroidManifest.xml:22:5-24:47
+36        android:name="org.tensorflow.lite.examples.imagesegmentation.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+36-->[androidx.core:core:1.15.0] C:\Users\hp\.gradle\caches\8.14.4\transforms\fc474b737ee1299a67cff3d7398d57c7\transformed\core-1.15.0\AndroidManifest.xml:23:9-81
+37        android:protectionLevel="signature" />
+37-->[androidx.core:core:1.15.0] C:\Users\hp\.gradle\caches\8.14.4\transforms\fc474b737ee1299a67cff3d7398d57c7\transformed\core-1.15.0\AndroidManifest.xml:24:9-44
+38
+39    <uses-permission android:name="org.tensorflow.lite.examples.imagesegmentation.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+39-->[androidx.core:core:1.15.0] C:\Users\hp\.gradle\caches\8.14.4\transforms\fc474b737ee1299a67cff3d7398d57c7\transformed\core-1.15.0\AndroidManifest.xml:26:5-97
+39-->[androidx.core:core:1.15.0] C:\Users\hp\.gradle\caches\8.14.4\transforms\fc474b737ee1299a67cff3d7398d57c7\transformed\core-1.15.0\AndroidManifest.xml:26:22-94
+40    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
+41    <uses-permission android:name="android.permission.READ_PHONE_STATE" />
+42    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
+43
+44    <application
+44-->C:\Users\hp\AndroidStudioProjects\SmartApp_Google_SAGHIRHiba\app\src\main\AndroidManifest.xml:28:5-57:19
+45        android:allowBackup="true"
+45-->C:\Users\hp\AndroidStudioProjects\SmartApp_Google_SAGHIRHiba\app\src\main\AndroidManifest.xml:29:9-35
+46        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+46-->[androidx.core:core:1.15.0] C:\Users\hp\.gradle\caches\8.14.4\transforms\fc474b737ee1299a67cff3d7398d57c7\transformed\core-1.15.0\AndroidManifest.xml:28:18-86
+47        android:debuggable="true"
+48        android:extractNativeLibs="true"
+49        android:icon="@mipmap/ic_launcher"
+49-->C:\Users\hp\AndroidStudioProjects\SmartApp_Google_SAGHIRHiba\app\src\main\AndroidManifest.xml:30:9-43
+50        android:label="@string/app_name"
+50-->C:\Users\hp\AndroidStudioProjects\SmartApp_Google_SAGHIRHiba\app\src\main\AndroidManifest.xml:31:9-41
+51        android:roundIcon="@mipmap/ic_launcher_round"
+51-->C:\Users\hp\AndroidStudioProjects\SmartApp_Google_SAGHIRHiba\app\src\main\AndroidManifest.xml:32:9-54
+52        android:supportsRtl="true"
+52-->C:\Users\hp\AndroidStudioProjects\SmartApp_Google_SAGHIRHiba\app\src\main\AndroidManifest.xml:33:9-35
+53        android:taskAffinity=""
+53-->C:\Users\hp\AndroidStudioProjects\SmartApp_Google_SAGHIRHiba\app\src\main\AndroidManifest.xml:34:9-32
+54        android:testOnly="true" >
+55        <activity
+55-->C:\Users\hp\AndroidStudioProjects\SmartApp_Google_SAGHIRHiba\app\src\main\AndroidManifest.xml:35:9-56:20
+56            android:name="org.tensorflow.lite.examples.imagesegmentation.MainActivity"
+56-->C:\Users\hp\AndroidStudioProjects\SmartApp_Google_SAGHIRHiba\app\src\main\AndroidManifest.xml:36:13-41
+57            android:clearTaskOnLaunch="true"
+57-->C:\Users\hp\AndroidStudioProjects\SmartApp_Google_SAGHIRHiba\app\src\main\AndroidManifest.xml:37:13-45
+58            android:configChanges="orientation|screenLayout|screenSize|smallestScreenSize"
+58-->C:\Users\hp\AndroidStudioProjects\SmartApp_Google_SAGHIRHiba\app\src\main\AndroidManifest.xml:38:13-91
+59            android:exported="true"
+59-->C:\Users\hp\AndroidStudioProjects\SmartApp_Google_SAGHIRHiba\app\src\main\AndroidManifest.xml:39:13-36
+60            android:resizeableActivity="true"
+60-->C:\Users\hp\AndroidStudioProjects\SmartApp_Google_SAGHIRHiba\app\src\main\AndroidManifest.xml:40:13-46
+61            android:rotationAnimation="seamless"
+61-->C:\Users\hp\AndroidStudioProjects\SmartApp_Google_SAGHIRHiba\app\src\main\AndroidManifest.xml:41:13-49
+62            android:theme="@style/AppTheme" >
+62-->C:\Users\hp\AndroidStudioProjects\SmartApp_Google_SAGHIRHiba\app\src\main\AndroidManifest.xml:42:13-44
+63
+64            <!-- Main app intent filter -->
+65            <intent-filter>
+65-->C:\Users\hp\AndroidStudioProjects\SmartApp_Google_SAGHIRHiba\app\src\main\AndroidManifest.xml:46:13-50:29
+66                <action android:name="android.intent.action.MAIN" />
+66-->C:\Users\hp\AndroidStudioProjects\SmartApp_Google_SAGHIRHiba\app\src\main\AndroidManifest.xml:47:17-69
+66-->C:\Users\hp\AndroidStudioProjects\SmartApp_Google_SAGHIRHiba\app\src\main\AndroidManifest.xml:47:25-66
+67
+68                <category android:name="android.intent.category.LAUNCHER" />
+68-->C:\Users\hp\AndroidStudioProjects\SmartApp_Google_SAGHIRHiba\app\src\main\AndroidManifest.xml:49:17-77
+68-->C:\Users\hp\AndroidStudioProjects\SmartApp_Google_SAGHIRHiba\app\src\main\AndroidManifest.xml:49:27-74
+69            </intent-filter>
+70
+71            <!-- Declare notch support -->
+72            <meta-data
+72-->C:\Users\hp\AndroidStudioProjects\SmartApp_Google_SAGHIRHiba\app\src\main\AndroidManifest.xml:53:13-55:40
+73                android:name="android.notch_support"
+73-->C:\Users\hp\AndroidStudioProjects\SmartApp_Google_SAGHIRHiba\app\src\main\AndroidManifest.xml:54:17-53
+74                android:value="true" />
+74-->C:\Users\hp\AndroidStudioProjects\SmartApp_Google_SAGHIRHiba\app\src\main\AndroidManifest.xml:55:17-37
+75        </activity>
+76
+77        <service
+77-->[androidx.camera:camera-camera2:1.2.0-alpha02] C:\Users\hp\.gradle\caches\8.14.4\transforms\952a72a255be7a8f2a41126a04fcd328\transformed\jetified-camera-camera2-1.2.0-alpha02\AndroidManifest.xml:25:9-34:19
+78            android:name="androidx.camera.core.impl.MetadataHolderService"
+78-->[androidx.camera:camera-camera2:1.2.0-alpha02] C:\Users\hp\.gradle\caches\8.14.4\transforms\952a72a255be7a8f2a41126a04fcd328\transformed\jetified-camera-camera2-1.2.0-alpha02\AndroidManifest.xml:26:13-75
+79            android:enabled="false"
+79-->[androidx.camera:camera-camera2:1.2.0-alpha02] C:\Users\hp\.gradle\caches\8.14.4\transforms\952a72a255be7a8f2a41126a04fcd328\transformed\jetified-camera-camera2-1.2.0-alpha02\AndroidManifest.xml:27:13-36
+80            android:exported="false" >
+80-->[androidx.camera:camera-camera2:1.2.0-alpha02] C:\Users\hp\.gradle\caches\8.14.4\transforms\952a72a255be7a8f2a41126a04fcd328\transformed\jetified-camera-camera2-1.2.0-alpha02\AndroidManifest.xml:28:13-37
+81            <meta-data
+81-->[androidx.camera:camera-camera2:1.2.0-alpha02] C:\Users\hp\.gradle\caches\8.14.4\transforms\952a72a255be7a8f2a41126a04fcd328\transformed\jetified-camera-camera2-1.2.0-alpha02\AndroidManifest.xml:31:13-33:89
+82                android:name="androidx.camera.core.impl.MetadataHolderService.DEFAULT_CONFIG_PROVIDER"
+82-->[androidx.camera:camera-camera2:1.2.0-alpha02] C:\Users\hp\.gradle\caches\8.14.4\transforms\952a72a255be7a8f2a41126a04fcd328\transformed\jetified-camera-camera2-1.2.0-alpha02\AndroidManifest.xml:32:17-103
+83                android:value="androidx.camera.camera2.Camera2Config$DefaultProvider" />
+83-->[androidx.camera:camera-camera2:1.2.0-alpha02] C:\Users\hp\.gradle\caches\8.14.4\transforms\952a72a255be7a8f2a41126a04fcd328\transformed\jetified-camera-camera2-1.2.0-alpha02\AndroidManifest.xml:33:17-86
+84        </service>
+85
+86        <uses-library
+86-->[androidx.window:window:1.1.0-alpha02] C:\Users\hp\.gradle\caches\8.14.4\transforms\fcebe64c81cf83f5fd3165627047179f\transformed\jetified-window-1.1.0-alpha02\AndroidManifest.xml:25:9-27:40
+87            android:name="androidx.window.extensions"
+87-->[androidx.window:window:1.1.0-alpha02] C:\Users\hp\.gradle\caches\8.14.4\transforms\fcebe64c81cf83f5fd3165627047179f\transformed\jetified-window-1.1.0-alpha02\AndroidManifest.xml:26:13-54
+88            android:required="false" />
+88-->[androidx.window:window:1.1.0-alpha02] C:\Users\hp\.gradle\caches\8.14.4\transforms\fcebe64c81cf83f5fd3165627047179f\transformed\jetified-window-1.1.0-alpha02\AndroidManifest.xml:27:13-37
+89        <uses-library
+89-->[androidx.window:window:1.1.0-alpha02] C:\Users\hp\.gradle\caches\8.14.4\transforms\fcebe64c81cf83f5fd3165627047179f\transformed\jetified-window-1.1.0-alpha02\AndroidManifest.xml:28:9-30:40
+90            android:name="androidx.window.sidecar"
+90-->[androidx.window:window:1.1.0-alpha02] C:\Users\hp\.gradle\caches\8.14.4\transforms\fcebe64c81cf83f5fd3165627047179f\transformed\jetified-window-1.1.0-alpha02\AndroidManifest.xml:29:13-51
+91            android:required="false" />
+91-->[androidx.window:window:1.1.0-alpha02] C:\Users\hp\.gradle\caches\8.14.4\transforms\fcebe64c81cf83f5fd3165627047179f\transformed\jetified-window-1.1.0-alpha02\AndroidManifest.xml:30:13-37
+92
+93        <provider
+93-->[androidx.emoji2:emoji2:1.0.0] C:\Users\hp\.gradle\caches\8.14.4\transforms\a4a865f09a6a10ad840a08de5b8d8bf0\transformed\jetified-emoji2-1.0.0\AndroidManifest.xml:26:9-34:20
+94            android:name="androidx.startup.InitializationProvider"
+94-->[androidx.emoji2:emoji2:1.0.0] C:\Users\hp\.gradle\caches\8.14.4\transforms\a4a865f09a6a10ad840a08de5b8d8bf0\transformed\jetified-emoji2-1.0.0\AndroidManifest.xml:27:13-67
+95            android:authorities="org.tensorflow.lite.examples.imagesegmentation.androidx-startup"
+95-->[androidx.emoji2:emoji2:1.0.0] C:\Users\hp\.gradle\caches\8.14.4\transforms\a4a865f09a6a10ad840a08de5b8d8bf0\transformed\jetified-emoji2-1.0.0\AndroidManifest.xml:28:13-68
+96            android:exported="false" >
+96-->[androidx.emoji2:emoji2:1.0.0] C:\Users\hp\.gradle\caches\8.14.4\transforms\a4a865f09a6a10ad840a08de5b8d8bf0\transformed\jetified-emoji2-1.0.0\AndroidManifest.xml:29:13-37
+97            <meta-data
+97-->[androidx.emoji2:emoji2:1.0.0] C:\Users\hp\.gradle\caches\8.14.4\transforms\a4a865f09a6a10ad840a08de5b8d8bf0\transformed\jetified-emoji2-1.0.0\AndroidManifest.xml:31:13-33:52
+98                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+98-->[androidx.emoji2:emoji2:1.0.0] C:\Users\hp\.gradle\caches\8.14.4\transforms\a4a865f09a6a10ad840a08de5b8d8bf0\transformed\jetified-emoji2-1.0.0\AndroidManifest.xml:32:17-75
+99                android:value="androidx.startup" />
+99-->[androidx.emoji2:emoji2:1.0.0] C:\Users\hp\.gradle\caches\8.14.4\transforms\a4a865f09a6a10ad840a08de5b8d8bf0\transformed\jetified-emoji2-1.0.0\AndroidManifest.xml:33:17-49
+100            <meta-data
+100-->[androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\hp\.gradle\caches\8.14.4\transforms\a09745b10d79bf20be3ac40be376962a\transformed\jetified-lifecycle-process-2.6.2\AndroidManifest.xml:29:13-31:52
+101                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+101-->[androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\hp\.gradle\caches\8.14.4\transforms\a09745b10d79bf20be3ac40be376962a\transformed\jetified-lifecycle-process-2.6.2\AndroidManifest.xml:30:17-78
+102                android:value="androidx.startup" />
+102-->[androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\hp\.gradle\caches\8.14.4\transforms\a09745b10d79bf20be3ac40be376962a\transformed\jetified-lifecycle-process-2.6.2\AndroidManifest.xml:31:17-49
+103            <meta-data
+103-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\hp\.gradle\caches\8.14.4\transforms\3dbc4ee96d0fad0d9d384edbd655de3d\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:29:13-31:52
+104                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+104-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\hp\.gradle\caches\8.14.4\transforms\3dbc4ee96d0fad0d9d384edbd655de3d\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:30:17-85
+105                android:value="androidx.startup" />
+105-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\hp\.gradle\caches\8.14.4\transforms\3dbc4ee96d0fad0d9d384edbd655de3d\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:31:17-49
+106        </provider>
+107
+108        <receiver
+108-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\hp\.gradle\caches\8.14.4\transforms\3dbc4ee96d0fad0d9d384edbd655de3d\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:34:9-52:20
+109            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+109-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\hp\.gradle\caches\8.14.4\transforms\3dbc4ee96d0fad0d9d384edbd655de3d\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:35:13-76
+110            android:directBootAware="false"
+110-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\hp\.gradle\caches\8.14.4\transforms\3dbc4ee96d0fad0d9d384edbd655de3d\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:36:13-44
+111            android:enabled="true"
+111-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\hp\.gradle\caches\8.14.4\transforms\3dbc4ee96d0fad0d9d384edbd655de3d\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:37:13-35
+112            android:exported="true"
+112-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\hp\.gradle\caches\8.14.4\transforms\3dbc4ee96d0fad0d9d384edbd655de3d\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:38:13-36
+113            android:permission="android.permission.DUMP" >
+113-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\hp\.gradle\caches\8.14.4\transforms\3dbc4ee96d0fad0d9d384edbd655de3d\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:39:13-57
+114            <intent-filter>
+114-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\hp\.gradle\caches\8.14.4\transforms\3dbc4ee96d0fad0d9d384edbd655de3d\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:40:13-42:29
+115                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+115-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\hp\.gradle\caches\8.14.4\transforms\3dbc4ee96d0fad0d9d384edbd655de3d\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:41:17-91
+115-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\hp\.gradle\caches\8.14.4\transforms\3dbc4ee96d0fad0d9d384edbd655de3d\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:41:25-88
+116            </intent-filter>
+117            <intent-filter>
+117-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\hp\.gradle\caches\8.14.4\transforms\3dbc4ee96d0fad0d9d384edbd655de3d\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:43:13-45:29
+118                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+118-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\hp\.gradle\caches\8.14.4\transforms\3dbc4ee96d0fad0d9d384edbd655de3d\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:44:17-85
+118-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\hp\.gradle\caches\8.14.4\transforms\3dbc4ee96d0fad0d9d384edbd655de3d\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:44:25-82
+119            </intent-filter>
+120            <intent-filter>
+120-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\hp\.gradle\caches\8.14.4\transforms\3dbc4ee96d0fad0d9d384edbd655de3d\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:46:13-48:29
+121                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+121-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\hp\.gradle\caches\8.14.4\transforms\3dbc4ee96d0fad0d9d384edbd655de3d\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:47:17-88
+121-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\hp\.gradle\caches\8.14.4\transforms\3dbc4ee96d0fad0d9d384edbd655de3d\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:47:25-85
+122            </intent-filter>
+123            <intent-filter>
+123-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\hp\.gradle\caches\8.14.4\transforms\3dbc4ee96d0fad0d9d384edbd655de3d\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:49:13-51:29
+124                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+124-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\hp\.gradle\caches\8.14.4\transforms\3dbc4ee96d0fad0d9d384edbd655de3d\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:50:17-95
+124-->[androidx.profileinstaller:profileinstaller:1.3.0] C:\Users\hp\.gradle\caches\8.14.4\transforms\3dbc4ee96d0fad0d9d384edbd655de3d\transformed\jetified-profileinstaller-1.3.0\AndroidManifest.xml:50:25-92
+125            </intent-filter>
+126        </receiver>
+127    </application>
+128
+129</manifest>
